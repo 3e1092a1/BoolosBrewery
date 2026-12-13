@@ -1,6 +1,8 @@
-# Z3-symmetric Hard-mode strategy (Q2=(1,2,3), engg_question_limit=2).
-# Exact average: 967/216 = 4.4768518519 questions (5802/1296 cases), engg_question_limit = 2.
-# Depth distribution (out of 1296): {4: 792, 5: 402, 6: 90, 7: 12} (61.1% finish in 4 Qs).
+# Asymmetric Engineer-swap Hard-mode strategy (Q2=(1,2,3), engg_question_limit=2).
+# Exact average: 2899/648 = 4.4737654321 questions (5798/1296 cases), engg_question_limit = 2.
+# Depth distribution (out of 1296): {4: 774, 5: 434, 6: 84, 7: 4} (59.7% finish in 4 Qs).
+# Branches b1=0 and b1=2 collapse to depth 6 with max 1 Engineer hit (250/3 each),
+# strictly beating the Z3-symmetric optimum 967/216 (4.47685) by 1/324.
 #
 # Tracks the set of still-consistent (role_assignment, philosopher_word) pairs (72 total,
 # since swapping Math/Phys yes/no conventions does not affect legal responses).
@@ -13,7 +15,7 @@ from strats import *
 
 R = (Foo, Bar, Baz)
 P = (Alice, Bob, Charlie, Dan)
-B = int.from_bytes(b85decode("0U;7+X5B;w%{!InVfdweZBVyja&MA%+?an$w$}-c(>71bCgS*m_!*H?x*B)q9FuOf;S#P~btzhZ;c?1jesGVRAO"))
+B = int.from_bytes(b85decode("2HvRwpNXq-yy$*5H>9_^w<7XSB=2QY59xNsEsxq}xUNmb@dxlTva577<J>t!%*NNGQN*fo8UvW+Gk$Q3oG1"))
 
 
 def build(a):
